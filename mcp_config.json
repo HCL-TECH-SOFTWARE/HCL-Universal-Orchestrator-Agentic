@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "uno-nova": {
+      "type": "streamable-http",
+      "url": "https://gateway.uno.example.com/mcp?agentId=nova"
+    },
+    "uno-orion": {
+      "type": "streamable-http",
+      "url": "hthttps://gateway.uno.example.com/mcp?agentId=orion"
+    }
+  }
+}
