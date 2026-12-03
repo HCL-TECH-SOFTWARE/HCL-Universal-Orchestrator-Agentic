@@ -1,4 +1,4 @@
-# UnO Nova Editing Workflows
+# UnO Flow Architect Editing Workflows
 
 Step-by-step procedures. Every write step requires user confirmation first.
 
@@ -37,5 +37,5 @@ Patching arrays: the array is replaced whole, so send every element that should 
    - `EMBEDDED`: text/template content using `${...}` interpolation, optional `J:`, `Y:`, `T:` prefixes.
 4. Pass `currentExpression` to improve an existing one. Show the result as a draft; apply via `patch_definition` only after confirmation.
 
-## Hand-off to Orion
-Stop and use `uno-orion` when the request is about plan instances: status, logs, rerun, cancel, release dependencies, priority, workstation limits/fences, or submitting a service.
+## Hand-off to Run Watcher
+Stop and use `run-watcher` when the request is about plan instances: status, logs, rerun, cancel, release dependencies, priority, workstation limits/fences, or submitting a service.

@@ -1,6 +1,6 @@
-# UnO Nova MCP Tool Reference
+# UnO Flow Architect MCP Tool Reference
 
-Nova tools act on **definitions**. Safety: Read-Only tools can run without confirmation; Mutating tools always need user confirmation.
+Flow Architect tools act on **definitions**. Safety: Read-Only tools can run without confirmation; Mutating tools always need user confirmation.
 
 ## objectType
 
@@ -45,8 +45,8 @@ Nova tools act on **definitions**. Safety: Read-Only tools can run without confi
 
 | Tool | Type | Description | Key Parameters |
 | :--- | :--- | :--- | :--- |
-| `query_task_history_runs` | Read-Only (shared with Orion) | OQL query over task history runs; `jobRunId` feeds the next tool. | `oqlFilter`, `limit`, `offset`, `includeContext` |
-| `get_task_json_context` | Read-Only (shared with Orion) | Runtime JSON context of one run. | `taskRunId` |
+| `query_task_history_runs` | Read-Only (shared with Run Watcher) | OQL query over task history runs; `jobRunId` feeds the next tool. | `oqlFilter`, `limit`, `offset`, `includeContext` |
+| `get_task_json_context` | Read-Only (shared with Run Watcher) | Runtime JSON context of one run. | `taskRunId` |
 | `natural_language_to_jsonata` | Read-Only (UNO only) | Generates a JSONata expression from a request and a run context. | `context` (JSON object), `userPrompt`, `expressionType` (`NONE` default, `BOOLEAN_EXPRESSION`, `EMBEDDED`), `currentExpression` (optional) |
 
 `natural_language_to_jsonata` returns `ERR: no expression was generated.` when nothing is produced; a `context` that is not a JSON object is rejected.

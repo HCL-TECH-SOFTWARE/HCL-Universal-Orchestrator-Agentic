@@ -1,21 +1,21 @@
 {
   "mcpServers": {
-    "uno-nova-unsafe": {
+    "flow-architect-unsafe": {
       "args": [
         "-y",
         "mcp-remote",
-        "https://gateway.uno.example.com/mcp?agentId=nova"
+        "https://gateway.uno.example.com/mcp?agentId=flow-architect"
       ],
       "command": "npx",
       "env": {
         "NODE_TLS_REJECT_UNAUTHORIZED": "0"
       }
     },
-    "uno-orion-unsafe": {
+    "run-watcher-unsafe": {
       "args": [
         "-y",
         "mcp-remote",
-        "https://gateway.uno.example.com/mcp?agentId=orion"
+        "https://gateway.uno.example.com/mcp?agentId=run-watcher"
       ],
       "command": "npx",
       "env": {

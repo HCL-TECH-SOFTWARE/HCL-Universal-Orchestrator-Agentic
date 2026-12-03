@@ -1,12 +1,12 @@
 {
   "mcpServers": {
-    "uno-nova": {
+    "flow-architect": {
       "type": "streamable-http",
-      "url": "https://gateway.uno.example.com/mcp?agentId=nova"
+      "url": "https://gateway.uno.example.com/mcp?agentId=flow-architect"
     },
-    "uno-orion": {
+    "run-watcher": {
       "type": "streamable-http",
-      "url": "hthttps://gateway.uno.example.com/mcp?agentId=orion"
+      "url": "hthttps://gateway.uno.example.com/mcp?agentId=run-watcher"
     }
   }
 }

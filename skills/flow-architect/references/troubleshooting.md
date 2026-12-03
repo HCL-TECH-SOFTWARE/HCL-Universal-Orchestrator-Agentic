@@ -1,6 +1,6 @@
-# Nova Troubleshooting
+# Flow Architect Troubleshooting
 
-Likely cause, how to verify, and the fix, for errors returned by Nova tools.
+Likely cause, how to verify, and the fix, for errors returned by Flow Architect tools.
 
 | Symptom | Likely cause | Verify | Fix |
 | :--- | :--- | :--- | :--- |

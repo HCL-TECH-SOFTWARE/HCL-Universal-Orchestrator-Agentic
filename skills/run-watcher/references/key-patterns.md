@@ -1,6 +1,6 @@
-# UnO Orion Key Filtering Patterns
+# UnO Run Watcher Key Filtering Patterns
 
-This reference explains how to construct and use object keys when querying HCL Universal Orchestrator (UnO) via Orion MCP tools.
+This reference explains how to construct and use object keys when querying HCL Universal Orchestrator (UnO) via Run Watcher MCP tools.
 
 ## Key Principles
 
@@ -69,5 +69,5 @@ If the user specifies only an object name without folders:
 | :--- | :--- | :--- | :--- |
 | `/fld1/wkfl2` | `@/@#/@/fld1/wkfl2` | `@/@#/fld1/wkfl2` | Do not insert an extra `/@` before the specified folder path. |
 | `fld1/wkfl2` | `@/@#/@/fld1/wkfl2` | `@/@#/fld1/wkfl2` | The input is a path; only add workstation wildcard. |
-| `DAILY*` | `@/@#/@/DAILY*` | `@/@#/@/DAILY@` | Orion wildcards use `@`, not `*`. |
+| `DAILY*` | `@/@#/@/DAILY*` | `@/@#/@/DAILY@` | Run Watcher wildcards use `@`, not `*`. |
 | `TASK_A` | `/TASK_A` | `@/@#/@/@.TASK_A` | Tasks must specify workflow workstation and workflow folder patterns. |

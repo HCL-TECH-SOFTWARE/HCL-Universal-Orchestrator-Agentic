@@ -1,13 +1,13 @@
 ---
-name: uno-orion
-description: Operate, monitor, diagnose, and recover HCL Universal Orchestrator (UnO) workloads using Orion MCP tools. Use when querying tasks, workflows, workstations, endpoints, or event sources in the plan, troubleshooting failed or stuck jobs, analyzing execution logs or JSON context, performing recovery actions (rerun, cancel, release dependencies, adjust priorities), managing workstations and resources, or submitting catalog services. Orion works on the plan (running and past workloads); to create or edit definitions, look up definition schemas, or generate JSONata expressions, use uno-nova instead.
+name: run-watcher
+description: Operate, monitor, diagnose, and recover HCL Universal Orchestrator (UnO) workloads using Run Watcher MCP tools. Use when querying tasks, workflows, workstations, endpoints, or event sources in the plan, troubleshooting failed or stuck jobs, analyzing execution logs or JSON context, performing recovery actions (rerun, cancel, release dependencies, adjust priorities), managing workstations and resources, or submitting catalog services. Run Watcher works on the plan (running and past workloads); to create or edit definitions, look up definition schemas, or generate JSONata expressions, use flow-architect instead.
 ---
 
-# UnO Orion Tools Skill
+# UnO Run Watcher Tools Skill
 
-This skill guides the use of Orion MCP tools to monitor, diagnose, troubleshoot, and operate workloads in HCL Universal Orchestrator (UnO).
+This skill guides the use of Run Watcher MCP tools to monitor, diagnose, troubleshoot, and operate workloads in HCL Universal Orchestrator (UnO).
 
-**Orion vs Nova:** Orion is the observability specialist and acts on the **plan** (tasks/workflows in plan, workstations, resources, endpoints, event sources, run logs and context). Nova ([uno-nova](../uno-nova/SKILL.md)) is the design specialist and acts on **definitions** (create, patch, replace, delete, schemas, JSONata). Orion diagnoses and recovers; when the fix is a definition change, hand over to Nova. Changing a definition does not alter work already in the plan.
+**Run Watcher vs Flow Architect:** Run Watcher is the observability specialist and acts on the **plan** (tasks/workflows in plan, workstations, resources, endpoints, event sources, run logs and context). Flow Architect ([flow-architect](../flow-architect/SKILL.md)) is the design specialist and acts on **definitions** (create, patch, replace, delete, schemas, JSONata). Run Watcher diagnoses and recovers; when the fix is a definition change, hand over to Flow Architect. Changing a definition does not alter work already in the plan.
 
 ---
 

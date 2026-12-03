@@ -1,17 +1,17 @@
 ---
-name: uno-nova
-description: Design and edit HCL Universal Orchestrator (UnO) definitions using Nova MCP tools — the design-time counterpart of Orion. Use when querying, creating, replacing, patching, or deleting definitions (folders, calendars, job definitions, job streams, endpoints, workstations, variable tables, credentials, ...), looking up definition or task-type plugin JSON schemas, listing plugins, or generating JSONata expressions from a task run's JSON context. For monitoring, diagnosing, or recovering workloads that are already in the plan (reruns, cancels, logs, priorities), use uno-orion instead.
+name: flow-architect
+description: Design and edit HCL Universal Orchestrator (UnO) definitions using Flow Architect MCP tools — the design-time counterpart of Run Watcher. Use when querying, creating, replacing, patching, or deleting definitions (folders, calendars, job definitions, job streams, endpoints, workstations, variable tables, credentials, ...), looking up definition or task-type plugin JSON schemas, listing plugins, or generating JSONata expressions from a task run's JSON context. For monitoring, diagnosing, or recovering workloads that are already in the plan (reruns, cancels, logs, priorities), use run-watcher instead.
 ---
 
-# UnO Nova Tools Skill
+# UnO Flow Architect Tools Skill
 
-This skill guides the use of Nova tools to **design and maintain definitions** in HCL Universal Orchestrator (UnO).
+This skill guides the use of Flow Architect tools to **design and maintain definitions** in HCL Universal Orchestrator (UnO).
 
 ---
 
-## Nova vs Orion: Who Does What
+## Flow Architect vs Run Watcher: Who Does What
 
-| | **Nova** (this skill) | **Orion** ([uno-orion](../uno-orion/SKILL.md)) |
+| | **Flow Architect** (this skill) | **Run Watcher** ([run-watcher](../run-watcher/SKILL.md)) |
 | :--- | :--- | :--- |
 | Role | Design specialist: author and edit definitions | Observability specialist: monitor, diagnose, recover |
 | Works on | **Definitions** (the model: what is stored and will run) | **The plan** (what is running or has run: tasks/workflows in plan, workstations, resources, endpoints, event sources) |
@@ -20,9 +20,9 @@ This skill guides the use of Nova tools to **design and maintain definitions** i
 | Shared tools | `query_task_history_runs`, `get_task_json_context` (both agents can call them) | |
 
 **Boundary rules**
-- Changing a definition does **not** change work already in the plan. To act on plan instances (cancel, rerun, reprioritise), hand over to Orion.
-- Orion diagnoses a failure; Nova fixes the definition that caused it. A typical hand-off: Orion finds the failing expression or parameter in a run's log/context, then Nova patches the job definition.
-- Do not use `query_definitions` to look for run status, and do not use Orion tools to edit definitions.
+- Changing a definition does **not** change work already in the plan. To act on plan instances (cancel, rerun, reprioritise), hand over to Run Watcher.
+- Run Watcher diagnoses a failure; Flow Architect fixes the definition that caused it. A typical hand-off: Run Watcher finds the failing expression or parameter in a run's log/context, then Flow Architect patches the job definition.
+- Do not use `query_definitions` to look for run status, and do not use Run Watcher tools to edit definitions.
 
 ---
 
@@ -41,11 +41,11 @@ This skill guides the use of Nova tools to **design and maintain definitions** i
 
 ## Detailed References
 
-- **Tool Inventory:** [references/tool-reference.md](references/tool-reference.md) — parameters, payload shapes, and return values for every Nova tool.
+- **Tool Inventory:** [references/tool-reference.md](references/tool-reference.md) — parameters, payload shapes, and return values for every Flow Architect tool.
 - **Editing Workflows:** [references/editing-workflows.md](references/editing-workflows.md) — create, patch (single and bulk), replace, delete, and JSONata procedures.
 
-- **Key Filters and OQL:** [references/keys-and-oql.md](references/keys-and-oql.md) — wildcard and OQL rules (shared with Orion, see its [key-patterns](../uno-orion/references/key-patterns.md) and [oql-guide](../uno-orion/references/oql-guide.md)), what differs for definitions, and paging.
-- **Troubleshooting:** [references/troubleshooting.md](references/troubleshooting.md) — cause, verification, and fix for common Nova tool errors.
+- **Key Filters and OQL:** [references/keys-and-oql.md](references/keys-and-oql.md) — wildcard and OQL rules (shared with Run Watcher, see its [key-patterns](../run-watcher/references/key-patterns.md) and [oql-guide](../run-watcher/references/oql-guide.md)), what differs for definitions, and paging.
+- **Troubleshooting:** [references/troubleshooting.md](references/troubleshooting.md) — cause, verification, and fix for common Flow Architect tool errors.
 
 ---
 

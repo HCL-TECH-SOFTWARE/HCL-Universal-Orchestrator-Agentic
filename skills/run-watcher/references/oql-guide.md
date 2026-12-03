@@ -1,6 +1,6 @@
 # Orchestration Query Language (OQL) Guide
 
-Orchestration Query Language (OQL) is the filtering language used across UnO Orion tools. It allows precise filtering using expressions structured like SQL `WHERE` clauses against object attributes.
+Orchestration Query Language (OQL) is the filtering language used across UnO Run Watcher tools. It allows precise filtering using expressions structured like SQL `WHERE` clauses against object attributes.
 
 ---
 

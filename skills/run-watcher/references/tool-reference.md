@@ -1,6 +1,6 @@
-# UnO Orion MCP Tool Reference
+# UnO Run Watcher MCP Tool Reference
 
-Comprehensive reference of available tools in the `mcp_uno-orion` namespace, categorized by domain and operational safety.
+Comprehensive reference of available tools in the `mcp_run-watcher` namespace, categorized by domain and operational safety.
 
 ---
 
