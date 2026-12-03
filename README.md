@@ -1,6 +1,6 @@
 # HCL Universal Orchestrator Agentic
 
-Agent Skills and MCP (Model Context Protocol) server definitions that let AI coding agents (e.g., GitHub Copilot) design, operate, monitor, and troubleshoot **HCL Universal Orchestrator (UnO)** workloads through natural-language interaction.
+Agent Skills and MCP (Model Context Protocol) server definitions that let external AI agents (e.g. Claude, GitHub Copilot, Google Antigravity, IBM Bob) design, operate, monitor, and troubleshoot **HCL Universal Orchestrator (UnO)** workloads through natural-language interaction.
 
 ## Overview
 
