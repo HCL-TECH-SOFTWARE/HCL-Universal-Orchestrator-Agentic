@@ -1,6 +1,7 @@
 ---
 name: run-watcher
 description: Operate, monitor, diagnose, and recover HCL Universal Orchestrator (UnO) workloads using Run Watcher MCP tools. Use when querying tasks, workflows, workstations, endpoints, or event sources in the plan, troubleshooting failed or stuck jobs, analyzing execution logs or JSON context, performing recovery actions (rerun, cancel, release dependencies, adjust priorities), managing workstations and resources, or submitting catalog services. Run Watcher works on the plan (running and past workloads); to create or edit definitions, look up definition schemas, or generate JSONata expressions, use flow-architect instead.
+license: Apache-2.0
 ---
 
 # UnO Run Watcher Tools Skill
