@@ -1,6 +1,7 @@
 ---
 name: flow-architect
 description: Design and edit HCL Universal Orchestrator (UnO) definitions using Flow Architect MCP tools — the design-time counterpart of Run Watcher. Use when querying, creating, replacing, patching, or deleting definitions (folders, calendars, job definitions, job streams, endpoints, workstations, variable tables, credentials, ...), looking up definition or task-type plugin JSON schemas, listing plugins, or generating JSONata expressions from a task run's JSON context. For monitoring, diagnosing, or recovering workloads that are already in the plan (reruns, cancels, logs, priorities), use run-watcher instead.
+license: Apache-2.0
 ---
 
 # UnO Flow Architect Tools Skill
