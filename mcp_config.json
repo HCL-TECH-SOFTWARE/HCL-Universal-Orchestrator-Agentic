@@ -6,7 +6,7 @@
     },
     "run-watcher": {
       "type": "streamable-http",
-      "url": "hthttps://gateway.uno.example.com/mcp?agentId=run-watcher"
+      "url": "https://gateway.uno.example.com/mcp?agentId=run-watcher"
     }
   }
 }
